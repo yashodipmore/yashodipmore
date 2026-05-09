@@ -4,7 +4,7 @@
 <!--                    CINEMATIC HEADER                        -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=220&section=header&text=Yashodip%20More&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20AI%20Researcher&descAlignY=60&descSize=17&descColor=c4b5fd"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=220&section=header&text=Yashodip%20More&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20AI%20Researcher&descAlignY=60&descSize=17&descColor=c4b5fd"/>ye
 
 <!-- ANIMATED BANNER LINE -->
 <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" height="3"/>
@@ -156,6 +156,30 @@ fun_fact: >
 
 <img src="https://github-profile-trophy.vercel.app/?username=yashodipmore&theme=darkhub&no-frame=true&column=7&margin-w=10" />
 
+</div>
+##  Pull Requests & Contributions
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![GitHub PRs](https://img.shields.io/github/issues-pr/yashodipmore/yashodipmore?style=flat-square&color=a855f7&label=Open+PRs)](https://github.com/yashodipmore)
+[![GitHub Issues](https://img.shields.io/github/issues/yashodipmore/yashodipmore?style=flat-square&color=ff6b6b&label=Open+Issues)](https://github.com/yashodipmore)
+[![GitHub Closed PRs](https://img.shields.io/github/issues-pr-closed/yashodipmore/yashodipmore?style=flat-square&color=22c55e&label=Closed+PRs)](https://github.com/yashodipmore)
+
+</div>
+
+<br/>
+
+<!-- Contribution activity graph -->
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashodipmore&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ff6b6b&area=true&hide_border=true" width="100%"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
