@@ -1,224 +1,90 @@
-<div align="center">
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    CINEMATIC HEADER                        -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=220&section=header&text=Yashodip%20More&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%E2%80%A2%20Open%20Source%20Contributor%20%E2%80%A2%20AI%20Researcher&descAlignY=60&descSize=17&descColor=c4b5fd"/>ye
-
-<!-- ANIMATED BANNER LINE -->
-<img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="100%" height="3"/>
-
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=800&color=C084FC&background=00000000&center=true&vCenter=true&width=860&height=45&lines=LFX+Mentee+%40+RISC-V+International+%F0%9F%9A%80;C4GT+DMP+2025+%7C+Top+94+from+55%2C000%2B+Applicants+%F0%9F%94%A5;AI+Research+Lead+%40+IIT+Ropar+%7C+Annam.AI+%F0%9F%A7%A0;Open+Source+Contributor+%7C+Google+Gemini+%7C+CNCF+%F0%9F%8C%90;%E2%82%B94%2C00%2C000%2B+in+Prizes+%26+Stipends+%F0%9F%92%B0;SWE+Intern+%40+Dunnhumby+%7C+Building+Real+Impact+%F0%9F%92%BC" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- SOCIAL BADGES -->
-<p>
-<a href="https://linkedin.com/in/yashodipmore22"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://yashodipmore.me"><img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-<a href="mailto:yashodipmore2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-<a href="https://github.com/yashodipmore"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=yashodipmore&color=a855f7&style=flat-square&label=Profile+Views"/>
-<img src="https://img.shields.io/github/followers/yashodipmore?style=flat-square&color=a855f7&label=Followers"/>
-</p>
-
-</div>
-
-<br/>
-
----
-
-<!-- ABOUT ME -->
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" align="right"/>
-
-### 🧑‍💻 About Me
-
-```yaml
-name: Yashodip More
-role: Software Engineer & Open Source Contributor
-location: India 🇮🇳
-
-currently:
-  - SWE Intern @ Dunnhumby
-  - LFX Mentee @ RISC-V International
-  - C4GT DMP 2025 — Top 94 / 55,000+
-
-building:
-  - Scalable AI-powered products
-  - Impactful open source contributions
-  - Real-world engineering solutions
-
-fun_fact: >
-  Non-CS background → cracked top OSS programs
-  and won Rs.4,00,000+ across global hackathons
-```
-
-<br clear="right"/>
-
----
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 💼 Professional Experience
-
-| Organization | Role | Duration | Impact |
-|---|---|---|---|
-| **Dunnhumby** | SWE Intern | Present | — |
-| **RISC-V International** | LFX Mentee | Sep – Nov 2025 | Toolchain Automation |
-| **Code For GovTech @ NSUT** | C4GT DMP 2025 | Jun – Aug 2025 | Top 94 / 55,000+ applicants • ₹1,00,000 |
-| **Annam.AI @ IIT Ropar** | AI Research Lead | May – Jul 2025 | Led 5-member team • ₹15,000/mo |
-| **Celebal Technologies** | Summer Intern | May – Jun 2025 | Full-Stack Development |
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🏆 Achievements & Hackathons
-
-| Event | Organizer | Achievement | Prize |
-|---|---|---|---|
-| **Annam.AI Hackathon** | IIT Ropar | 🥉 3rd Place (100+ teams) | **₹3,00,000** + Phase II Funding |
-| **GSMA Open Gateway** | Nokia | 🌟 Rank 4 / Top 10 (1,800+ teams) | Elite Finalist |
-| **Launchly Project Sprint** | Devpost | 🥉 3rd Place | **$100 USD** + Balsamiq License |
-| **IICPC CodeFest'25** | IIT Madras | 🌍 Global Rank 121 (45K+ participants) | Top 0.3% |
-| **Globathon** | Globatech, Pune | Top 8 Finalist (200+ teams) | Finalist |
-| **Tesco InnovAItion Jam** | Tesco | Top 8 Finalist (8K+ participants) | Finalist |
-| **Fynd Hacktimus 2025** | Fynd | Finalist | Top Teams |
-
-<div align="center">
-
-### 💎 Total Earnings: ₹4,00,000+ 💎
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,go,postgres,react,nodejs,express,fastapi,tailwind,html,css,pytorch,tensorflow,opencv,sklearn,git,docker,kubernetes,aws,linux&perline=12" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🌍 Open Source Contributions
-
-<div align="center">
-
-> *"The best way to learn is to contribute."*
-
-<br/>
-
-[![LFX Mentee](https://img.shields.io/badge/LFX_Mentee-RISC--V_International-663399?style=for-the-badge)](https://mentorship.lfx.linuxfoundation.org/)
-[![C4GT DMP](https://img.shields.io/badge/C4GT-DMP_2025_Intern-7342F5?style=for-the-badge)](https://c4gt.dev/)
-[![GSSoC](https://img.shields.io/badge/GSSoC-Extended_Contributor-F50057?style=for-the-badge)](https://gssoc.girlscript.tech/)
-[![SSOC](https://img.shields.io/badge/SSOC-Contributor-00BC8C?style=for-the-badge)](https://ssoc.devfolio.co/)
-[![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-Participant-FF4500?style=for-the-badge)](https://hacktoberfest.com/)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| 🏢 Organization | 🔗 Project | 🛠️ Contribution Type | 🌟 Status |
-|---|---|---|---|
-| **Google** | [Gemini API](https://ai.google.dev/) | AI Integration & SDK Contributions | ✅ Contributor |
-| **CNCF / Layer5** | [Meshery](https://meshery.io/) | Cloud Native Mesh Management | ✅ Active |
-| **Processing Foundation** | [p5.js](https://p5js.org/) | Creative Coding Framework | ✅ Active |
-| **Keploy** | [keploy/keploy](https://keploy.io/) | API Testing Automation | ✅ Active |
-| **RISC-V International** | Toolchain Automation | LFX Mentorship | ✅ Mentee |
-| **Code For GovTech** | GovTech Platform | Open Civic Tech | ✅ DMP 2025 |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=yashodipmore&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&ring_color=a78bfa" />
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=yashodipmore&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=ff6b6b&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b949e" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashodipmore&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=yashodipmore&theme=darkhub&no-frame=true&column=7&margin-w=10" />
-
-</div>
-##  Pull Requests & Contributions
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge&logo=github" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-[![GitHub PRs](https://img.shields.io/github/issues-pr/yashodipmore/yashodipmore?style=flat-square&color=a855f7&label=Open+PRs)](https://github.com/yashodipmore)
-[![GitHub Issues](https://img.shields.io/github/issues/yashodipmore/yashodipmore?style=flat-square&color=ff6b6b&label=Open+Issues)](https://github.com/yashodipmore)
-[![GitHub Closed PRs](https://img.shields.io/github/issues-pr-closed/yashodipmore/yashodipmore?style=flat-square&color=22c55e&label=Closed+PRs)](https://github.com/yashodipmore)
-
-</div>
-
-<br/>
-
-<!-- Contribution activity graph -->
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashodipmore&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ff6b6b&area=true&hide_border=true" width="100%"/>
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/yashodipmore22"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-&nbsp;
-<a href="https://github.com/yashodipmore"><img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-&nbsp;
-<a href="https://yashodipmore.me"><img src="https://img.shields.io/badge/Portfolio-Visit_Now-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-&nbsp;
-<a href="mailto:yashodipmore2004@gmail.com"><img src="https://img.shields.io/badge/Email-Drop_a_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/><br/>
-
-```
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║        "Code. Contribute. Create Impact." 🚀             ║
-║                                                          ║
-║    Open to: SWE Roles • Research • Collaborations        ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<br/>
-
-<!-- CONTRIBUTION SNAKE GRAPH - at the very bottom -->
-<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashodipmore/yashodipmore/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yashodipmore/yashodipmore/output/github-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/yashodipmore/yashodipmore/output/github-snake-dark.svg" width="100%"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/earth-still.webp">
+  <img src="./assets/earth.webp" width="100%" alt="Yashodip More, Software Engineer I at dunnhumby in Gurugram, India. A developer looks up at a rotating Earth made of dots.">
 </picture>
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=100&section=footer"/>
+<p align="center">
+  <a href="https://www.yashodipmore.in/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.yashodipmore.in/contributions/">Contributions</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yashodipmore22/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:yashodipmore2004@gmail.com">Email</a>
+</p>
+
+I'm a **Software Engineer I at [dunnhumby](https://www.dunnhumby.com/)** in Gurugram, India. I helped bring our campaign management platform to six production tenants and cut daily Cloud Run costs from **$40 to $2**.
+
+I studied electrical engineering. My open source work spans RISC-V toolchains, civic software with Code for GovTech and developer tools like Gemini CLI and LangChain.
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yashodipmore/patchloom-mcp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/patchloom-still.webp">
+          <img src="./assets/patchloom.webp" width="100%" alt="Patchloom MCP on GitHub. A rotating 3D trefoil knot above a mountain lake.">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/yashodipmore/patchloom-mcp">Patchloom MCP</a></h3>
+      <p>A local MCP server for coding agents to inspect issues, review pull requests and check CI on GitHub and GitLab.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yashodipmore/RISC-V-CPU-Simulator-Assembler">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./assets/riscv-still.webp">
+          <img src="./assets/riscv.webp" width="100%" alt="RISC-V CPU Simulator on GitHub. A rotating projection of a 4D tesseract above a desert.">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/yashodipmore/RISC-V-CPU-Simulator-Assembler">RISC-V CPU Simulator</a></h3>
+      <p>An RV32I assembler and simulator. Step through instructions, inspect registers and measure cache performance.</p>
+    </td>
+  </tr>
+</table>
+
+- **[RetailSync AI](https://github.com/yashodipmore/RetailSyncAI)** lets users create and edit retail ads with natural language and a Fabric.js canvas.
+- **[Free-CLI](https://github.com/yashodipmore/Free-CLI)** brings a coding agent, MCP tools and a live session dashboard to the terminal.
+
+## Open source
+
+- **[Gemini CLI #20682](https://github.com/google-gemini/gemini-cli/pull/20682)** enabled automatic removal of deprecated settings after the migration deadline.
+- **[LangChain #36359](https://github.com/langchain-ai/langchain/pull/36359)** fixed shell cleanup so it wouldn't kill other processes in the caller's process group.
+- **[RISC-V ISA Manual #2797](https://github.com/riscv/riscv-isa-manual/pull/2797)** corrected navigation labels for the privileged architecture.
+
+[Browse all my pull requests and issues →](https://www.yashodipmore.in/contributions/)
+
+## Experience
+
+- **dunnhumby** · Software Engineer I since August 2026. During my internship from February to July 2026, I built a Salesforce sandbox adapter and shipped React and ASP.NET features for Tesco Media & Insights.
+- **RISC-V International** · As an LFX mentee from September to November 2025, I automated the generation of assembler and compiler components from the RISC-V Unified Database.
+- **Code for GovTech** · In DMP 2025, I migrated a government billing app to Ionic React and integrated Google Play purchases.
+- **Annam.AI at IIT Ropar** · I led a team of five developers building AgriWaste2Fuel with FastAPI and YOLOv8.
+- **Celebal Technologies** · I worked on full-stack development during my summer internship in 2025.
+
+## Recognition
+
+- **Linux Foundation LiFT Scholar** · Training and Certification Scholarship, 2026.
+- **Annam.AI Hackathon** · 3rd place among 100+ teams at IIT Ropar, with ₹3,00,000 and Phase II funding.
+- **IICPC CodeFest 2025** · Global rank 121 among 45,000+ participants.
+- **GSMA Open Gateway** · 4th place among 1,800+ teams in the Nokia challenge.
+
+<details>
+  <summary>More hackathons and community programs</summary>
+
+- **Launchly Project Sprint** · 3rd place, $100 and a Balsamiq license.
+- **Globathon** and **Tesco InnovAItion Jam** · Top 8 finalist in both events.
+- **Fynd Hacktimus 2025** · Finalist.
+- **Open source programs** · [GSSoC](https://gssoc.girlscript.org/), [SSOC](https://ssoc.devfolio.co/) and [Hacktoberfest](https://hacktoberfest.com/).
+
+</details>
+
+## Tools I use
+
+**Languages** · C, C++, Go, Python, JavaScript, TypeScript, HTML, CSS<br>
+**Applications** · React, Node.js, Express, FastAPI, ASP.NET, Tailwind CSS<br>
+**Infrastructure** · Linux, Git, Docker, Kubernetes, Cloud Run, AWS, PostgreSQL<br>
+**Machine learning** · PyTorch, TensorFlow, OpenCV, scikit-learn
+
+<!-- The Earth uses Natural Earth 1:110m land polygons. -->
